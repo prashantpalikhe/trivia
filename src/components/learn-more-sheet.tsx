@@ -28,7 +28,7 @@ function buildPrompt(question: Question, selectedAnswer: string, wasCorrect: boo
 The correct answer is: "${question.correctAnswer}"
 The user answered: "${selectedAnswer}" which was ${wasCorrect ? "correct" : "incorrect"}.
 
-Provide a brief, engaging explanation (2-3 short paragraphs) about why the correct answer is right. Include an interesting fact or context that helps the user remember this. Include relevant images using markdown image syntax to make the explanation more visual and memorable. Use markdown formatting. Be concise.`;
+Provide a brief, engaging explanation (2-3 short paragraphs) about why the correct answer is right. Include an interesting fact or context that helps the user remember this. Use markdown formatting. Be concise.`;
 }
 
 export function LearnMoreSheet({
